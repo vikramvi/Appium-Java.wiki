@@ -9,9 +9,14 @@
 6. Start appium server from Appium client
 
 ###### Android Test Cases
-7. Launch existing emulator from command line 
-7.1 No need of any configuration in Appium Client
+7. Running test cases on emulator 
+7.1 Launch existing emulator from command line ( make sure you've at least 1 emulator configured )
+7.2 Or add emulator info in Android Settings with mandatory values set App Path and Launch AVD
+8. Connect real device to laptop and run test cases on it
 
 ###### iOS Test Cases
 8. Configure Appium Client , chose iOS settings > Basic 
    Enter values for App Path and Force Device  ,Platform Version values
+
+8.1 Running on actual device is not as easy as Android device
+
