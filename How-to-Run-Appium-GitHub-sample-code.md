@@ -1,4 +1,4 @@
-Welcome to the Appium-Java wiki!
+###### Welcome to the Appium-Java wiki!
 
 1. Clone repo https://github.com/appium/appium
 2. Update submodules
