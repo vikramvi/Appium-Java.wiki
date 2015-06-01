@@ -8,10 +8,10 @@ Welcome to the Appium-Java wiki!
 5. Right Click on project directory > Maven > Update Project > Force Update of Snapshots/Releases
 6. Start appium server from Appium client
 
-###Android Test Cases
+###### Android Test Cases
 7. Launch existing emulator from command line 
 7.1 No need of any configuration in Appium Client
 
-###iOS Test Cases
+###### iOS Test Cases
 8. Configure Appium Client , chose iOS settings > Basic 
    Enter values for App Path and Force Device  ,Platform Version values
